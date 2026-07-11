@@ -1,13 +1,27 @@
-## Hi there 👋
-**LinetIvyCutinha/LinetIvyCutinha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Linet Ivy Cutinha
 
-Here are some ideas to get you started:
+🎓 MCA Student | Aspiring Software Developer | Web Developer | UI/UX Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I enjoy turning ideas into practical applications through clean code and intuitive design. My interests include Web Development, Artificial Intelligence, Machine Learning, and UI/UX Design. I'm continuously learning, building projects, and looking for opportunities to grow as a developer.
+
+## Currently Learning
+- Full Stack Web Development
+- Machine Learning & AI
+- Data Structures & Algorithms
+
+## Tech Stack
+HTML • CSS • JavaScript • Python • Java • PHP • C# • MySQL • Git • GitHub • Streamlit • Figma
+
+## Projects
+- AI Document Assistant
+- Machine Learning Classification Project
+- House Booking Application
+- Shop Stock Management System
+- UI/UX Design Projects
+
+## Goals
+- Contribute to Open Source
+- Build impactful applications
+- Secure a Software Development Internship
+
+**Let's connect and build something amazing!**
