@@ -17,7 +17,6 @@ HTML • CSS • JavaScript • Python • Java • PHP • C# • MySQL • Git
 - Machine Learning Classification Project
 - House Booking Application
 - Shop Stock Management System
-- UI/UX Design Projects
 
 ## Goals
 - Contribute to Open Source
